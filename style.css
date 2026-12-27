@@ -14,6 +14,8 @@ nav{
     text-decoration: none;
     font-size: 23px;
     font-weight: bold;
+    padding-left: 2%;
+    border-radius: 10px;
 }
 
 .link{
@@ -27,8 +29,66 @@ nav{
     font-size: 16px;
 }
 
-body {
+#accueil {
     margin: 0;
     background: url(Git\ &\ GitHub\(1\).png);
     background-size: cover;
+    width: 60% 60%;
+}
+
+main{
+    padding-left: 5%;
+}
+
+.slogan {
+    display: inline-block;
+    color: #FC7A00;
+    background-color: #191919;
+    padding: 8px 14px;
+    border-left: 3px solid #FC7A00;
+}
+
+.titre {
+    font-size: 60px;
+    color: #000000;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.titre span {
+    color: #FC7A00;
+}
+
+.accroche {
+    color: #533405;
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 500px;
+}
+.accroche {
+    color: #FC7A00;
+    font-size: 24px;
+    font-style: italic;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.accroche span {
+    color: #F5F1EA;
+    font-style: normal;
+}
+
+.explorer {
+    display: inline-block;
+    background-color: #FC7A00;
+    color: black;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.explorer:hover {
+    background-color: white;
 }
