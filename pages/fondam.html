@@ -17,30 +17,52 @@
         </nav>
     </header>
     <section class="intro">
-        <img src="/CSS/Git.jpg" alt="capture d'écran">
+        <img class="logogit" src="/CSS/Git.jpg" alt="image du logo git">
         <div>
             <h1>Les fondamentaux de <span>Git</span></h1>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit velit quasi similique minima suscipit sapiente facilis quos? Maxime quaerat totam itaque sunt optio beatae consequatur!</p>
+            <p style="line-height: 1.5">Git est un logiciel de gestion de versions, gratuit et open source, que l'on installe sur son ordinateur. Il garde l'historique d'un projet : à chaque fois que tu le décides, il enregistre l'état de tes fichiers dans un commit, accompagné d'un message qui explique ce qui a changé. <br>Grâce à cet historique, tu peux voir ce qui a été modifié, quand et par qui, puis revenir à une version précédente si quelque chose ne marche plus. Git permet aussi de créer des branches pour essayer une nouvelle idée sans toucher à la version principale, et de les fusionner ensuite. <br>Il a été créé en 2005 par Linus Torvalds, le créateur de Linux. Il fonctionne sans Internet et sert aussi bien à une personne seule qu'à une équipe. <a href="https://git-scm.com/book/fr/v2/Démarrage-rapide-Rudiments-de-Git">En savoir plus</a></p>
         </div> 
     </section>
     <section class="cartes">
         <div>
             <h2>A quoi ça sert ?</h2>
-            <p>Historique, retour en arrière, travail à plusieurs</p>
+            <p>
+                <ul style="line-height: 1.5">
+                    <li>Garder un historique : tu sais ce qui a changé, quand et pourquoi.</li>
+                    <li>Revenir en arrière : si ton site marchait hier et plus aujourd'hui, tu peux retrouver une version enregistrée qui marchait.</li>
+                    <li>Essayer sans risque : une branche te permet de tester une idée sans toucher à la version principale.</li>
+                    <li>Travailler à plusieurs : chacun avance de son côté, puis Git réunit le travail et signale les conflits.</li>
+                </ul>
+            </p>
         </div>
+        <hr>
         <div>
             <h2>Comment ça marche ?</h2>
         </div>
     </section>
-    <hr>
     <section class="instalgit">
         <ol>
-            <li>Aller sur le site de <a href="https://git-scm.com">Git</a> et installe le logiciel en suite suivre les indications (intiutifs)</li>
-            <li>Fini, rechercher dans votre barre de recherche <abbr title="un terminal">Git Dash</abbr>. Saisir la commande "git --version"<details><summary>Un problème ?</summary>Si une erreur apparait cela veut dire que l'intallation avait été mal excécuté, veuillez recommencer.</details></li>
-            <li><abbr title="Git doit connaître l'identité de la personne qui effectue les modifications.">Configurer son identité</abbr>. Saisir la commande <strong>git config --global user.name "Votre Nom"</strong> puis <strong>git config --global user.email "votre@email.com"</strong> (en n'oubliant surtout pas de mettre <strong>VOS</strong> réelles informations) <details><summary>Pourquoi ?</summary>Chaque <abbr title="enregistrement d'une modification">commit</abbr> sera associé à cette identité.</details></li>
-            <li>Définir la <abbr title="un espace de travail séparé pour essayer quelque chose avant de l'intégrer au projet officiel.">branche</abbr> principale. Saisir la commande "git config --global init.defaultBranch main"</li>
-            <li>Vérifier sa configuration. Il faut s'assurer que les informations ont bien été enregistrées et pour se faire saisissez la commande "git config --list". <br>Cette commande affiche les paramètres configurés.</li>
+            <li>Aller sur le site de <a href="https://git-scm.com">Git</a> et installe le logiciel en suite suivre les indications (intiutifs)
+            </li>
+            <li>
+                Rechercher dans votre barre de recherche <abbr title="un terminal">Git Dash</abbr>. Saisir la commande <span>"git --version"</span> <br><img src="/CSS/etape2.jpg" alt="capture d'écran"><details><summary>Un problème ?</summary>Si une erreur apparait cela veut dire que l'intallation avait été mal excécuté, veuillez recommencer.</details>
+            </li>
+            <li>
+                <abbr title="Git doit connaître l'identité de la personne qui effectue les modifications.">Configurer son identité</abbr>. Saisir la commande <span>git config --global user.name "Votre Nom"</span> puis <span>git config --global user.email "votre@email.com"</span> (en n'oubliant surtout pas de mettre <strong>VOS</strong> réelles informations) <br><img src="/CSS/etape3.jpg" alt="captured'écran"> <details><summary>Pourquoi ?</summary>Chaque <abbr title="enregistrement d'une modification">commit</abbr> sera associé à cette identité.</details>
+            </li>
+            <li>
+                Définir la <abbr title="un espace de travail séparé pour essayer quelque chose avant de l'intégrer au projet officiel.">branche</abbr> principale. Saisir la commande <span>git config --global init.defaultBranch main</span>
+            </li>
+            <li>
+                Vérifier sa configuration. Il faut s'assurer que les informations ont bien été enregistrées et pour se faire saisissez la commande <span>git config --list</span>. <br>Cette commande affiche les paramètres configurés.
+            </li>
         </ol>
     </section>
+    <footer>
+            <nav class="boutons">
+                <a href="reception.html">← Retour</a>
+                <a href="command.html">Les commandes →</a>
+            </nav>
+    </footer>
 </body>
 </html>
