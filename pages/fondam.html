@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les fondamentaux</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body class="autresback">
+    <header>
+         <nav>
+            <a id="logo" href="/Index.html"><abbr title="accueil">Git & GitHub</abbr></a>
+            <div class="link">
+            <a href="progression.html">Progression</a>
+            <a href="apropos.html">A propos</a>
+            </div>
+        </nav>
+    </header>
+    <section class="intro">
+        <img src="/CSS/Git.jpg" alt="capture d'écran">
+        <div>
+            <h1>Les fondamentaux de <span>Git</span></h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit velit quasi similique minima suscipit sapiente facilis quos? Maxime quaerat totam itaque sunt optio beatae consequatur!</p>
+        </div> 
+    </section>
+    <section class="cartes">
+        <div>
+            <h2>A quoi ça sert ?</h2>
+            <p>Historique, retour en arrière, travail à plusieurs</p>
+        </div>
+        <div>
+            <h2>Comment ça marche ?</h2>
+        </div>
+    </section>
+    <hr>
+    <section class="instalgit">
+        <ol>
+            <li>Aller sur le site de <a href="https://git-scm.com">Git</a> et installe le logiciel en suite suivre les indications (intiutifs)</li>
+            <li>Fini, rechercher dans votre barre de recherche <abbr title="un terminal">Git Dash</abbr>. Saisir la commande "git --version"<details><summary>Un problème ?</summary>Si une erreur apparait cela veut dire que l'intallation avait été mal excécuté, veuillez recommencer.</details></li>
+            <li><abbr title="Git doit connaître l'identité de la personne qui effectue les modifications.">Configurer son identité</abbr>. Saisir la commande <strong>git config --global user.name "Votre Nom"</strong> puis <strong>git config --global user.email "votre@email.com"</strong> (en n'oubliant surtout pas de mettre <strong>VOS</strong> réelles informations) <details><summary>Pourquoi ?</summary>Chaque <abbr title="enregistrement d'une modification">commit</abbr> sera associé à cette identité.</details></li>
+            <li>Définir la <abbr title="un espace de travail séparé pour essayer quelque chose avant de l'intégrer au projet officiel.">branche</abbr> principale. Saisir la commande "git config --global init.defaultBranch main"</li>
+            <li>Vérifier sa configuration. Il faut s'assurer que les informations ont bien été enregistrées et pour se faire saisissez la commande "git config --list". <br>Cette commande affiche les paramètres configurés.</li>
+        </ol>
+    </section>
+</body>
+</html>
