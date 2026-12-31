@@ -195,3 +195,43 @@ summary{
 .titre2 h2 {
     margin-top: 20px;
 }
+
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    color: #FC7A00;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+summary::after {
+    content: "⌄";
+    margin-left: 8px;
+}
+
+details[open] summary::after {
+    content: "⌃";
+}
+
+summary:hover {
+    color: white;
+}
+
+.menu-deroulant {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-deroulant a {
+    color: #D0C5E8;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.menu-deroulant a:hover {
+    color: #FC7A00;
+    transform: translateX(5px);
+}
