@@ -161,10 +161,37 @@ footer{
     padding-top: 100px;
 }
 
-span{
+code, span{
     color: #FC7A00;
 }
 
 summary{
     color: #c56d1b;
+}
+
+.mainrecep{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    padding: 0 5%;
+    box-sizing: border-box;
+    padding-top: 150px;
+}
+
+.titre2 {
+    flex: 1;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Logos */
+.titre2 img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.titre2 h2 {
+    margin-top: 20px;
 }

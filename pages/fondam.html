@@ -6,7 +6,7 @@
     <title>Les fondamentaux</title>
     <link rel="stylesheet" href="/CSS/style.css">
 </head>
-<body class="autresback">
+<body>
     <header>
          <nav>
             <a id="logo" href="/Index.html"><abbr title="accueil">Git & GitHub</abbr></a>
@@ -26,14 +26,12 @@
     <section class="cartes">
         <div>
             <h2>A quoi ça sert ?</h2>
-            <p>
                 <ul style="line-height: 1.5">
                     <li>Garder un historique : tu sais ce qui a changé, quand et pourquoi.</li>
                     <li>Revenir en arrière : si ton site marchait hier et plus aujourd'hui, tu peux retrouver une version enregistrée qui marchait.</li>
                     <li>Essayer sans risque : une branche te permet de tester une idée sans toucher à la version principale.</li>
                     <li>Travailler à plusieurs : chacun avance de son côté, puis Git réunit le travail et signale les conflits.</li>
                 </ul>
-            </p>
         </div>
         <hr>
         <div>
@@ -42,19 +40,29 @@
     </section>
     <section class="instalgit">
         <ol>
-            <li>Aller sur le site de <a href="https://git-scm.com">Git</a> et installe le logiciel en suite suivre les indications (intiutifs)
+            <li>Aller sur le site de <a href="https://git-scm.com">Git</a> et installe le logiciel en suite suivre les indications (intuitives)
             </li>
             <li>
-                Rechercher dans votre barre de recherche <abbr title="un terminal">Git Dash</abbr>. Saisir la commande <span>"git --version"</span> <br><img src="/CSS/etape2.jpg" alt="capture d'écran"><details><summary>Un problème ?</summary>Si une erreur apparait cela veut dire que l'intallation avait été mal excécuté, veuillez recommencer.</details>
+                Rechercher dans votre barre de recherche <abbr title="un terminal venant après l'installation de Git">Git Bash</abbr>. Saisir la commande 
+                <code>git --version</code> <br> 
+                <img src="/CSS/etape2.jpg" alt="capture d'écran">
+                <details>
+                    <summary>Un problème ?</summary>Si une erreur apparait cela veut dire que l'intallation avait été mal excécutée, veuillez recommencer.
+                </details>
             </li>
             <li>
-                <abbr title="Git doit connaître l'identité de la personne qui effectue les modifications.">Configurer son identité</abbr>. Saisir la commande <span>git config --global user.name "Votre Nom"</span> puis <span>git config --global user.email "votre@email.com"</span> (en n'oubliant surtout pas de mettre <strong>VOS</strong> réelles informations) <br><img src="/CSS/etape3.jpg" alt="captured'écran"> <details><summary>Pourquoi ?</summary>Chaque <abbr title="enregistrement d'une modification">commit</abbr> sera associé à cette identité.</details>
+                <abbr title="Git doit connaître l'identité de la personne qui effectue les modifications.">
+                    Configurer son identité
+                </abbr>. Saisir la commande <code>git config --global user.name "Votre Nom"</code> puis <code>git config --global user.email "votre@email.com"</code> (en n'oubliant surtout pas de mettre <strong>VOS</strong> réelles informations) <br> <img src="/CSS/etape3.jpg" alt="captured'écran"> 
+                <details>
+                    <summary>Pourquoi ?</summary>Chaque <abbr title="enregistrement d'une modification">commit</abbr> sera associé à cette identité.
+                </details>
             </li>
             <li>
-                Définir la <abbr title="un espace de travail séparé pour essayer quelque chose avant de l'intégrer au projet officiel.">branche</abbr> principale. Saisir la commande <span>git config --global init.defaultBranch main</span>
+                Définir la <abbr title="un espace de travail séparé pour essayer quelque chose avant de l'intégrer au projet officiel.">branche</abbr> principale. Saisir la commande <code>git config --global init.defaultBranch main</code>
             </li>
             <li>
-                Vérifier sa configuration. Il faut s'assurer que les informations ont bien été enregistrées et pour se faire saisissez la commande <span>git config --list</span>. <br>Cette commande affiche les paramètres configurés.
+                Vérifier sa configuration. Il faut s'assurer que les informations ont bien été enregistrées et pour se faire saisissez la commande <code>git config --list</code>. <br>Cette commande affiche les paramètres configurés.
             </li>
         </ol>
     </section>
