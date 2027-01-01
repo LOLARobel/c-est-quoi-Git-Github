@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les commandes Giit</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+     <header>
+        <nav>
+            <a id="logo" href="/Index.html">
+                <abbr title="Accueil">Git & GitHub</abbr>
+            </a>
+
+            <div class="link">
+                <a href="/pages/reception.html">liens de navigation</a>
+                <a href="apropos.html">A propos</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+
+        <img class="logogit" src="/CSS/Git.jpg" alt="Logo Git">
+
+        <div>
+            <h1>Les commandes de <span>Git</span></h1>
+
+            <p style="line-height: 1.5">
+                Git fonctionne à l'aide de commandes qui permettent
+                de gérer les modifications d'un projet. Chaque commande
+                possède un rôle précis : créer un dépôt, enregistrer
+                son travail, consulter son historique ou encore
+                travailler avec d'autres développeurs.
+
+                <br><br>
+
+                Découvrons les commandes essentielles et apprenons
+                progressivement à les utiliser.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- PREMIERE SECTION -->
+
+    <section class="cartes">
+
+        <div>
+            <h2>1. Les premières commandes</h2>
+
+            <p style="line-height: 1.5">
+                Avant de commencer à travailler sur un projet,
+                certaines commandes permettent de vérifier son
+                environnement et de préparer son espace de travail.
+            </p>
+
+            <h3>Vérifier la version de Git</h3>
+
+            <p>
+                Cette commande permet de vérifier si Git est
+                correctement installé sur votre ordinateur.
+            </p>
+
+            <pre><code>git --version</code></pre>
+
+            <h3>Créer un dépôt Git</h3>
+
+            <p>
+                La commande <code>git init</code> permet d'initialiser
+                Git dans un dossier. Elle transforme ce dossier en
+                dépôt Git afin de commencer à suivre ses modifications.
+            </p>
+
+            <pre><code>git init</code></pre>
+
+            <h3>Vérifier l'état du projet</h3>
+
+            <p>
+                <code>git status</code> permet de connaître l'état
+                des fichiers : ceux qui ont été modifiés, ajoutés
+                ou qui ne sont pas encore suivis par Git.
+            </p>
+
+            <pre><code>git status</code></pre>
+
+        </div>
+
+        <hr>
+
+        <!-- DEUXIEME SECTION -->
+
+        <div>
+            <h2>2. Enregistrer ses modifications</h2>
+
+            <p style="line-height: 1.5">
+                Lorsque tu travailles sur un projet, tu peux ajouter
+                de nouvelles pages, modifier ton code ou corriger
+                des erreurs. Git possède plusieurs commandes pour
+                enregistrer ces changements.
+            </p>
+
+            <h3>Ajouter des fichiers</h3>
+
+            <p>
+                <code>git add</code> permet de sélectionner les
+                modifications que l'on souhaite intégrer au prochain
+                enregistrement.
+            </p>
+
+            <pre><code>git add index.html</code></pre>
+
+            <p>
+                Pour ajouter toutes les modifications :
+            </p>
+
+            <pre><code>git add .</code></pre>
+
+            <h3>Enregistrer un commit</h3>
+
+            <p>
+                La commande <code>git commit</code> enregistre
+                les modifications sélectionnées avec un message
+                qui explique le travail effectué.
+            </p>
+
+            <pre><code>git commit -m "Ajout de la page d'accueil"</code></pre>
+
+            <h3>Consulter l'historique</h3>
+
+            <p>
+                <code>git log</code> permet de consulter les commits
+                précédemment enregistrés dans le projet.
+            </p>
+
+            <pre><code>git log</code></pre>
+
+        </div>
+
+        <hr>
+
+        <!-- TROISIEME SECTION -->
+
+        <div>
+            <h2>3. Comparer les modifications</h2>
+
+            <p style="line-height: 1.5">
+                Git permet également de consulter les différences
+                entre les versions de ses fichiers.
+            </p>
+
+            <h3>Voir les modifications</h3>
+
+            <p>
+                La commande <code>git diff</code> affiche les
+                changements effectués depuis le dernier commit,
+                lorsqu'ils ne sont pas encore ajoutés à la sélection.
+            </p>
+
+            <pre><code>git diff</code></pre>
+
+            <h3>Voir les fichiers sélectionnés</h3>
+
+            <p>
+                Pour consulter les modifications déjà ajoutées
+                avec <code>git add</code> :
+            </p>
+
+            <pre><code>git diff --staged</code></pre>
+
+        </div>
+
+        <hr>
+
+        <!-- QUATRIEME SECTION -->
+
+        <div>
+            <h2>4. Travailler avec les branches</h2>
+
+            <p style="line-height: 1.5">
+                Les branches permettent de travailler sur différentes
+                versions d'un projet sans modifier directement
+                la branche principale.
+            </p>
+
+            <h3>Afficher les branches</h3>
+
+            <pre><code>git branch</code></pre>
+
+            <h3>Créer une branche</h3>
+
+            <pre><code>git branch nouvelle-fonctionnalite</code></pre>
+
+            <h3>Changer de branche</h3>
+
+            <pre><code>git switch nouvelle-fonctionnalite</code></pre>
+
+            <h3>Créer et rejoindre une branche</h3>
+
+            <pre><code>git switch -c nouvelle-fonctionnalite</code></pre>
+
+            <h3>Fusionner une branche</h3>
+
+            <p>
+                La commande <code>git merge</code> permet de
+                réunir les modifications d'une branche dans
+                la branche actuelle.
+            </p>
+
+            <pre><code>git merge nouvelle-fonctionnalite</code></pre>
+
+        </div>
+
+        <hr>
+
+        <!-- CINQUIEME SECTION -->
+
+        <div>
+            <h2>5. Travailler avec un dépôt distant</h2>
+
+            <p style="line-height: 1.5">
+                Un dépôt distant est un dépôt hébergé sur une
+                plateforme comme GitHub. Ces commandes permettent
+                de faire circuler les modifications entre son
+                ordinateur et ce dépôt distant.
+            </p>
+
+            <h3>Récupérer un projet</h3>
+
+            <p>
+                <code>git clone</code> permet de télécharger
+                une copie d'un dépôt distant sur son ordinateur.
+            </p>
+
+            <pre><code>git clone URL_DU_DEPOT</code></pre>
+
+            <h3>Afficher les dépôts distants</h3>
+
+            <pre><code>git remote -v</code></pre>
+
+            <h3>Envoyer ses modifications</h3>
+
+            <p>
+                <code>git push</code> permet d'envoyer les commits
+                locaux vers le dépôt distant.
+            </p>
+
+            <pre><code>git push origin main</code></pre>
+
+            <h3>Récupérer les modifications</h3>
+
+            <p>
+                <code>git pull</code> permet de récupérer les
+                modifications du dépôt distant et de les intégrer
+                dans la branche actuelle.
+            </p>
+
+            <pre><code>git pull</code></pre>
+
+        </div>
+
+    </section>
+
+
+    <!-- FIN -->
+
+    <section class="instalgit">
+
+        <h2>Un petit conseil avant de commencer</h2>
+
+        <p style="line-height: 1.5">
+            Il n'est pas nécessaire de mémoriser toutes les commandes
+            dès le début. L'essentiel est de comprendre leur rôle
+            et de savoir dans quelle situation les utiliser.
+
+            Commence par les commandes de base, puis découvre
+            progressivement les autres.
+        </p>
+
+        <p>
+            Pour aller plus loin :
+            <a href="https://git-scm.com/docs">
+                Documentation officielle de Git
+            </a>
+        </p>
+
+    </section>
+
+
+    <footer>
+        <nav class="boutons">
+            <a href="fondam.html">← Retour</a>
+            <a href="commits.html">Notion de commits →</a>
+        </nav>
+    </footer>
+</body>
+</html>
