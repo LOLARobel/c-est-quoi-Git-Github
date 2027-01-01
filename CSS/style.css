@@ -142,7 +142,7 @@ header {
     width: 100%;
 }
 
-ol{
+ol, ul{
     line-height: 2.5;
 }
 

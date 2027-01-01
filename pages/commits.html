@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notion de commit</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a id="logo" href="/Index.html">
+                <abbr title="Retour à l'accueil">Git & GitHub</abbr>
+            </a>
+
+            <div class="link">
+                <a href="/pages/reception.html">liens de navigation</a>
+                <a href="apropos.html">À propos</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+
+        <img class="logogit" src="/CSS/Git.jpg" alt="Logo Git">
+
+        <div>
+            <h1>La notion de <span>commit</span></h1>
+
+            <p>
+                Chaque modification apportée à un projet raconte
+                une étape de son évolution. Mais comment garder
+                une trace de ces changements ?
+
+                C'est là qu'intervient le commit : un enregistrement
+                qui permet de conserver l'état d'un projet à un
+                moment précis et de retrouver son historique.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 1. DEFINITION -->
+
+    <section class="cartes">
+
+        <h2>1. C'est quoi un commit ?</h2>
+
+        <p>
+            Dans Git, un commit est un enregistrement des modifications
+            sélectionnées dans un projet.
+
+            Imagine que tu travailles sur un site web. Tu termines
+            ta page d'accueil, puis tu décides d'enregistrer cette
+            étape avant de commencer une autre page.
+
+            Tu peux alors créer un commit.
+        </p>
+
+        <p>
+            Chaque commit possède un identifiant unique et un message
+            qui permet de comprendre ce qui a été réalisé.
+        </p>
+
+        <div class="exemple-commit">
+            <h3>Un exemple concret</h3>
+
+            <p>Tu construis ton site Git & GitHub :</p>
+
+            <ul>
+                <li>Premier commit : création de la structure HTML.</li>
+                <li>Deuxième commit : ajout de la navigation.</li>
+                <li>Troisième commit : création de la page Git.</li>
+                <li>Quatrième commit : amélioration du design.</li>
+            </ul>
+
+            <p>
+                Chacune de ces étapes peut être enregistrée
+                dans un commit différent.
+            </p>
+        </div>
+
+        <h2>2. À quoi sert un commit ?</h2>
+
+        <p>
+            Un commit ne sert pas simplement à enregistrer du code.
+            Il permet de mieux contrôler l'évolution d'un projet.
+        </p>
+
+        <h3>Conserver l'historique</h3>
+
+        <p>
+            Git conserve les différents commits effectués.
+            Tu peux ainsi consulter les étapes précédentes
+            de ton projet et comprendre comment il a évolué.
+        </p>
+
+        <h3>Retrouver une ancienne version</h3>
+
+        <p>
+            Imaginons que tu apportes une modification à ton site
+            et qu'elle provoque un problème.
+
+            Grâce aux commits, tu peux retrouver un état antérieur
+            de ton projet et examiner ce qui a changé.
+        </p>
+
+        <h3>Comprendre le travail effectué</h3>
+
+        <p>
+            Les messages associés aux commits permettent de savoir
+            pourquoi une modification a été réalisée, sans devoir
+            examiner chaque fichier.
+        </p>
+
+        <h2>3. Comment fonctionne un commit ?</h2>
+
+        <p>
+            Avant de créer un commit, il faut comprendre que Git
+            distingue trois espaces de travail.
+        </p>
+
+        <h3>Le Working Directory</h3>
+
+        <p>
+            C'est le dossier dans lequel tu travailles réellement.
+            Tu peux y créer des fichiers, modifier ton HTML ou
+            améliorer ton CSS.
+        </p>
+
+        <h3>La Staging Area</h3>
+
+        <p>
+            C'est une zone de préparation. Elle permet de choisir
+            précisément les modifications que tu souhaites inclure
+            dans ton prochain commit.
+        </p>
+
+        <h3>Le Repository</h3>
+
+        <p>
+            C'est l'espace dans lequel Git conserve les commits
+            réalisés et l'historique du projet.
+        </p>
+
+        <div class="schema-commit">
+
+            <div>
+                <strong>Working Directory</strong>
+                <p>Modifier les fichiers</p>
+            </div>
+
+            <div>
+                <strong>Staging Area</strong>
+                <p>Préparer les changements</p>
+            </div>
+
+            <div>
+                <strong>Repository</strong>
+                <p>Enregistrer le commit</p>
+            </div>
+
+        </div>
+
+        <p>
+            Pour passer d'un espace à l'autre, Git utilise
+            notamment deux commandes importantes :
+        </p>
+
+        <pre><code>git add .</code></pre>
+
+        <p>
+            Cette commande ajoute les modifications sélectionnées
+            à la zone de préparation.
+        </p>
+
+        <pre><code>git commit -m "Mon premier commit"</code></pre>
+
+        <p>
+            Elle crée ensuite un commit à partir des modifications
+            présentes dans la Staging Area.
+        </p>
+
+        <details>
+            <summary>Pourquoi ne pas faire directement un commit ?</summary>
+
+            <p>
+                La Staging Area te permet de choisir les modifications
+                à enregistrer.
+
+                Par exemple, si tu as modifié trois fichiers, mais
+                que tu souhaites enregistrer uniquement deux d'entre
+                eux, tu peux les ajouter séparément avec git add.
+            </p>
+        </details>
+
+        <h2>4. Créer son premier commit</h2>
+
+        <p>
+            Passons maintenant à la pratique. Pour cet exemple,
+            nous allons utiliser un petit projet contenant un fichier
+            index.html.
+        </p>
+
+        <h3>Étape 1 : ouvrir Git Bash</h3>
+
+        <p>
+            Ouvre Git Bash dans le dossier de ton projet.
+            Vérifie ensuite que tu te trouves dans le bon dossier.
+        </p>
+
+        <h3>Étape 2 : initialiser le dépôt</h3>
+
+        <pre><code>git init</code></pre>
+
+        <p>
+            Cette commande initialise un dépôt Git dans ton dossier.
+        </p>
+
+        <h3>Étape 3 : vérifier les modifications</h3>
+
+        <pre><code>git status</code></pre>
+
+        <p>
+            Git affiche les fichiers présents dans ton projet
+            et indique ceux qui ne sont pas encore suivis.
+        </p>
+
+        <h3>Étape 4 : préparer les modifications</h3>
+
+        <pre><code>git add index.html</code></pre>
+
+        <p>
+            Ton fichier est maintenant placé dans la zone
+            de préparation.
+        </p>
+
+        <h3>Étape 5 : créer le commit</h3>
+
+        <pre><code>git commit -m "Création de la page d'accueil"</code></pre>
+
+        <p>
+            Félicitations ! Tu viens de créer ton premier commit.
+        </p>
+
+        <h3>Étape 6 : vérifier le résultat</h3>
+
+        <pre><code>git log</code></pre>
+
+        <p>
+            Cette commande affiche l'historique des commits
+            de ton projet.
+        </p>
+
+        <h2>5. Que contient un commit ?</h2>
+
+        <p>
+            Un commit possède plusieurs informations qui permettent
+            de l'identifier et de comprendre son contenu.
+        </p>
+
+        <h3>L'identifiant (Hash)</h3>
+
+        <p>
+            Chaque commit possède un identifiant unique appelé
+            <abbr title="Identifiant cryptographique du commit">Hash</abbr>.
+            Il permet de distinguer un commit des autres.
+        </p>
+
+        <h3>L'auteur</h3>
+
+        <p>
+            Il indique l'identité associée à la création du commit.
+            C'est notamment pour cela que Git demande de configurer
+            son nom et son adresse e-mail.
+        </p>
+
+        <h3>La date</h3>
+
+        <p>
+            Elle indique quand le commit a été créé.
+        </p>
+
+        <h3>Le message</h3>
+
+        <p>
+            C'est une courte description qui explique les
+            modifications enregistrées.
+        </p>
+
+        <div class="exemple-commit">
+            <h3>Exemple d'informations d'un commit</h3>
+
+            <pre><code>
+commit a81f92c...
+Author: Jean Dupont
+Date:   30 Dec 2026
+
+    Ajout de la page d'accueil
+            </code></pre>
+
+            <p>
+                Cet exemple est illustratif : les informations
+                réelles dépendent de ton projet.
+            </p>
+        </div>
+
+        <h2>6. Comment rédiger un bon message de commit ?</h2>
+
+        <p>
+            Un message de commit doit permettre de comprendre
+            rapidement ce qui a été modifié.
+        </p>
+
+        <h3>Quelques exemples</h3>
+
+        <div class="exemple-commit">
+
+            <p>À éviter :</p>
+
+            <pre><code>modifications</code></pre>
+
+            <pre><code>test</code></pre>
+
+            <p>À privilégier :</p>
+
+            <pre><code>Ajout de la barre de navigation</code></pre>
+
+            <pre><code>Correction du lien vers la page Git</code></pre>
+
+            <pre><code>Amélioration du style du header</code></pre>
+
+        </div>
+
+        <p>
+            Un bon message doit être :
+        </p>
+
+        <ul>
+            <li>Clair et compréhensible.</li>
+            <li>Assez court pour être lu rapidement.</li>
+            <li>Précis sur la modification effectuée.</li>
+            <li>Consacré à un changement cohérent.</li>
+        </ul>
+
+        <h2>7. Les commits avec GitHub Desktop</h2>
+
+        <p>
+            Il n'est pas obligatoire d'utiliser Git Bash pour
+            créer un commit. GitHub Desktop propose une interface
+            graphique qui permet de réaliser les mêmes opérations
+            essentielles.
+        </p>
+
+        <p>
+            Dans l'application, tu retrouves notamment :
+        </p>
+
+        <ul>
+            <li>La liste des fichiers modifiés.</li>
+            <li>La possibilité de sélectionner les fichiers.</li>
+            <li>Un champ pour écrire le message du commit.</li>
+            <li>Un bouton pour enregistrer le commit.</li>
+            <li>Un historique pour consulter les anciens commits.</li>
+        </ul>
+
+        <details>
+            <summary>Git Bash ou GitHub Desktop : lequel utiliser ?</summary>
+
+            <p>
+                Les deux permettent de travailler avec Git.
+                Git Bash utilise des commandes écrites dans un terminal,
+                tandis que GitHub Desktop propose des boutons et
+                des interfaces visuelles.
+
+                Les deux peuvent être utilisés dans un même projet.
+            </p>
+        </details>
+
+        <div class="exemple-commit">
+
+            <h2>À retenir</h2>
+
+            <p>
+                Un commit est un point d'enregistrement dans
+                l'évolution d'un projet.
+
+                Il permet de conserver un historique organisé,
+                de comprendre les modifications et de retrouver
+                les différentes étapes du développement.
+            </p>
+
+            <p>
+                La prochaine étape consiste à découvrir les branches,
+                qui permettent de travailler sur différentes
+                évolutions d'un même projet.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <nav class="boutons">
+            <a href="command.html">← Les commandes</a>
+            <a href="branches.html">Les branches →</a>
+        </nav>
+    </footer>
+</body>
+</html>
